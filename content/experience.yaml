@@ -1,18 +1,56 @@
 # Newest first. Each company has one or more roles; `highlights` are the bullets.
+- company: First Advantage
+  location: Sandy Springs, GA
+  roles:
+    - title: Principal Security Engineer, Product Architecture & Security Engineering
+      start: Sep 2025
+      end: Present
+      tags: [AWS WAF, Azure WAF, F5 BIG-IP ASM, Qualys TotalCloud, Cloud Custodian, Terraform, Python / Django, Agentic AI]
+      highlights:
+        - >-
+          Architected and led a unified multi-cloud WAF program across AWS, Azure and
+          F5/on-prem, with observability dashboards, logging pipelines and production
+          blocking, plus an F5 BIG-IP ASM policy-as-code pipeline: IaC baselines, PR change
+          summaries, apply-on-merge, scheduled drift detection and hardened self-hosted runners.
+        - >-
+          Wrote the 2026 Cloud Security Strategy and rolled out CIS-aligned posture
+          management (Qualys TotalCloud with custom AWS policies). Shifted security left with
+          Secure Advantage, an IaC scanner for developers (Terraform, Bicep, CloudFormation),
+          a central guardrail repository (AWS SCP, Azure Policy, Cloud Custodian, AWS Config)
+          and an agent that generates CIS policies.
+        - >-
+          Hardened the AWS (EC2 Image Builder) and Azure golden image pipelines to CIS
+          benchmarks for Windows and Linux, with vulnerability scanning in CI/CD, and delivered
+          a multi-cloud Cloudflare edge application security proof of concept in Terraform.
+        - >-
+          Built security engineering platforms: Walter, a Python/Django/PostgreSQL/Celery
+          service that routes security findings into application and DevOps ticketing;
+          Autodoc, an agentic AI platform that documents a product's full footprint across
+          infrastructure, code and supporting systems; and a metrics ETL framework with
+          custom SDKs for Qualys, Drata, NetSPI, OpsLevel and Azure WAF coverage.
+        - >-
+          Automated SSL certificate lifecycle in production and won approval for DigiCert
+          Trust Lifecycle Manager to modernize internal PKI.
+        - >-
+          Partner with sales and enterprise customers on security requirements (OAuth 2.0
+          mTLS, SFTP/S3 integrations, SCAP reviews), lead architectural risk reviews for AI
+          use cases and third-party integrations, and drove consolidation of corporate
+          domains onto one management platform.
+
 - company: Omnissa
   location: Sandy Springs, GA
   note: VMware's end-user computing division, spun off as an independent company.
   roles:
     - title: Staff Engineer, UEM Cloud Services / SaaS
       start: Jul 2024
-      end: Present
+      end: Sep 2025
       tags: [AWS, Terraform, Ansible, GitHub Actions, RDS, ElastiCache]
       highlights:
         - >-
           Led the two migrations the separation from VMware/Broadcom required:
           VMware Cloud on AWS to AWS native, and Bitbucket/Bamboo to GitHub and GitHub Actions.
         - >-
-          Leading the UEM infrastructure transition: extending our automation to run
+          Led the UEM infrastructure transition: extending our automation to run
           on AWS native, vCenter and future platforms, including migrating customer
           environments and data between them.
         - >-

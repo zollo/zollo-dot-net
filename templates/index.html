@@ -261,7 +261,7 @@
           <li><span class="mono dim">from</span> {{ profile.location }}</li>
         </ul>
       </div>
-      <div class="term term-live" data-email="{{ profile.email }}" data-github="{{ profile.github }}">
+      <div class="term term-live" data-email="{{ profile.email }}" data-github="{{ profile.github }}" data-role="{{ profile.title | lower }} @ {{ profile.company | lower }}">
         <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>try me: type <b>help</b></span></div>
         <div class="term-body term-scroll" aria-live="polite">
           <div class="term-out"><span class="out">Welcome to zollo.net. Type <b>help</b> to see what I can do.</span></div>
