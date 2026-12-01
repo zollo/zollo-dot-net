@@ -36,6 +36,7 @@
     <ul class="nav-links" id="nav-links">
       <li><a href="#about">about</a></li>
       <li><a href="#experience">experience</a></li>
+      <li><a href="#photos">photos</a></li>
       <li><a href="#projects">projects</a></li>
       <li><a href="#homelab">homelab</a></li>
       <li><a href="#skills">skills</a></li>
@@ -160,6 +161,22 @@
         <span class="hash mono">0000000</span> <span class="muted">Initial commit, April 2005: first job in IT.</span>
       </li>
     </ol>
+  </section>
+
+  <!-- ───────────── photos ───────────── -->
+  <section id="photos" class="section wrap" aria-labelledby="photos-h">
+    <h2 class="section-title" id="photos-h"><span class="cmd">ls</span> ~/Pictures/conferences</h2>
+    <p class="section-intro">{{ gallery.intro }}</p>
+    <ul class="gallery">
+      {% for p in gallery.photos %}
+      <li>
+        <figure class="polaroid snap">
+          {{ picture(images["gallery-" ~ p.file.rsplit(".", 1)[0]], p.alt, "(max-width: 560px) 92vw, (max-width: 960px) 45vw, 270px") }}
+          <figcaption class="mono">{{ p.caption }}</figcaption>
+        </figure>
+      </li>
+      {% endfor %}
+    </ul>
   </section>
 
   <!-- ───────────── projects ───────────── -->

@@ -15,8 +15,11 @@ Everything you'd normally want to change is in `content/`:
 | `content/projects.yaml` | Open-source project cards. Add `live: https://…` to show a "try it" link |
 | `content/homelab.yaml` | The homelab rack and highlights. **Architecture level only** (see below) |
 | `content/skills.yaml` | Skill groups and certifications |
+| `content/gallery.yaml` | Conference and team photos: file, caption, alt text |
 
-Photos are in `assets/photos/`. The build resizes them to WebP and JPEG at several widths and
+Photos are in `assets/photos/`; conference photos in `assets/photos/gallery/`. Add those already
+resized (about 1200px) with EXIF/GPS stripped (the tests check), and don't name other people in
+captions. The build resizes them to WebP and JPEG at several widths and
 makes the social preview card (`img/og-card.jpg`).
 
 Markup is in `templates/` (`index.html`, `404.html`, `base.html`), styles in `static/css/site.css`,

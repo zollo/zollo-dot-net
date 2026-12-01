@@ -213,6 +213,18 @@ h3 { margin: 0; font-size: 1.05rem; letter-spacing: -0.01em; }
 .polaroid img { border-radius: 3px; }
 .polaroid figcaption { font-size: 0.8rem; color: var(--muted); padding-top: 10px; text-align: center; }
 .prose p { margin: 0 0 16px; }
+
+/* photos: a loose pile of polaroids */
+.gallery { list-style: none; margin: 0; padding: 0; columns: 4 240px; column-gap: 22px; }
+.gallery li { break-inside: avoid; padding: 6px 0 16px; }
+.polaroid.snap { position: static; transform: rotate(var(--tilt, 0deg)); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.gallery li:nth-child(4n+1) .snap { --tilt: -1.4deg; }
+.gallery li:nth-child(4n+2) .snap { --tilt: 1deg; }
+.gallery li:nth-child(4n+3) .snap { --tilt: -0.6deg; }
+.gallery li:nth-child(4n) .snap { --tilt: 1.5deg; }
+.polaroid.snap:hover { transform: rotate(0deg) scale(1.02); box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4); }
+.polaroid.snap img { width: 100%; }
+.polaroid.snap figcaption { font-size: 0.75rem; line-height: 1.4; }
 .mini-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 28px 0 16px; }
 .mini { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; }
 .mini h3 { font: 700 0.8rem "JetBrains Mono", monospace; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-3); margin-bottom: 10px; }
@@ -380,6 +392,10 @@ h3 { margin: 0; font-size: 1.05rem; letter-spacing: -0.01em; }
   body { font-size: 16px; }
   .mini-grid, .lab-highlights { grid-template-columns: 1fr; }
   .cards, .skills { grid-template-columns: 1fr; }
+  .gallery { columns: 2; column-gap: 14px; }
+  .gallery li { padding: 4px 0 12px; }
+  .polaroid.snap { padding: 6px 6px 4px; }
+  .polaroid.snap figcaption { font-size: 0.66rem; padding-top: 6px; }
   .stat-value { font-size: 1.4rem; }
   .pipeline { flex-direction: column; align-items: flex-start; }
   .pipeline li + li { margin-left: 0; margin-top: 18px; }
