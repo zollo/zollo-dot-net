@@ -88,6 +88,7 @@
   var scroller = term.querySelector(".term-scroll");
   var email = term.getAttribute("data-email");
   var github = term.getAttribute("data-github");
+  var role = term.getAttribute("data-role");
   var history = [];
   var hIndex = 0;
 
@@ -124,8 +125,8 @@
       print("  clear      clear the screen");
     },
     whoami: function () {
-      print("joe zollo. staff engineer @ omnissa.");
-      print("i automate infrastructure so nobody has to click through it twice.");
+      print("joe zollo. " + role + ".");
+      print("i put security guardrails in code so nobody has to click through them twice.");
     },
     projects: function () {
       document.querySelectorAll("#projects .card h3 a").forEach(function (a) {

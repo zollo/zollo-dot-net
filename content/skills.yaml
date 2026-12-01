@@ -1,13 +1,17 @@
 # Skills, grouped. Shown as `ls`-style listings.
 groups:
+  - group: cloud security & governance
+    items: [Cloud security strategy, CSPM / Qualys TotalCloud, AWS SCP, AWS Config, Azure Policy, Cloud Custodian, CIS Benchmarks, Golden image hardening, Risk reviews, Drata, NetSPI, OpsLevel]
+  - group: waf & edge
+    items: [AWS WAF (CDK), Azure WAF (Front Door / App Gateway), F5 BIG-IP ASM, Cloudflare, Policy-as-code, DigiCert Trust Lifecycle Manager]
   - group: automation & devops
-    items: [Terraform / OpenTofu, Ansible, GitHub Actions, Jenkins, Bamboo, Packer, Helm, Argo CD, Python, Bash, PowerShell, Groovy]
+    items: [Terraform / OpenTofu, Ansible, Bicep, CloudFormation, AWS CDK, GitHub Actions, Jenkins, Bamboo, Packer, Helm, Argo CD, Python / Django / Celery, PostgreSQL, Bash, PowerShell, Groovy, Agentic AI tooling]
   - group: infrastructure
-    items: [AWS, vSphere, Hyper-V, Proxmox, Kubernetes / EKS / k3s, Docker, Active Directory, DNS / DHCP, Group Policy, Windows Server, RHEL / Debian]
+    items: [AWS, Azure, vSphere, Hyper-V, Proxmox, Kubernetes / EKS / k3s, Docker, Active Directory, DNS / DHCP, Group Policy, Windows Server, RHEL / Debian]
   - group: networking
     items: [AWS ALB / NLB, NSX, pfSense, Sophos, Ubiquiti, Meraki, Ruckus, IPsec / SSL VPN, Avi, F5, HAProxy, PKI, NetFlow / packet capture]
-  - group: security & compliance
-    items: [Identity & access management, SSO / ADFS / Entra ID, Rapid7, Wazuh, HIPAA, PCI-DSS, ISO 27001]
+  - group: identity & compliance
+    items: [Identity & access management, SSO / ADFS / Entra ID, OAuth 2.0 / mTLS, Rapid7, Wazuh, HIPAA, PCI-DSS, ISO 27001, GovCloud, CJIS / GCCH]
   - group: observability
     items: [Prometheus, Grafana, Loki, Elasticsearch / Kibana / Beats]
 

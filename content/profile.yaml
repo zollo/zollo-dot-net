@@ -2,39 +2,43 @@
 name: Joseph Zollo
 short_name: Joe
 handle: zollo
-title: Staff Engineer
-company: Omnissa
+title: Principal Security Engineer
+company: First Advantage
 location: Atlanta, GA
 site_url: https://www.zollo.net
 email: joe@zollo.net
 github: https://github.com/zollo
 # linkedin: https://www.linkedin.com/in/<your-handle>   # uncomment to show a LinkedIn link
 
-tagline: I build the automation that keeps large fleets of servers boring.
+tagline: I build the guardrails, pipelines and automation that keep cloud platforms secure and boring.
 description: >-
-  Joseph Zollo is a Staff Engineer at Omnissa who designs infrastructure and
-  automation platforms on AWS, vSphere and Kubernetes, and builds open-source
-  self-hosted tools in his spare time.
+  Joseph Zollo is a Principal Security Engineer at First Advantage who leads
+  cloud security architecture, WAF and posture management, and security
+  automation across AWS and Azure, and builds open-source self-hosted tools in
+  his spare time.
 
 # Lines printed by the terminal in the hero, after `$ whoami`.
 whoami:
-  - "joe zollo :: staff engineer @ omnissa"
-  - "20 years: network tech -> sysadmin -> SRE -> staff"
-  - "infra-as-code | ci/cd | kubernetes | windows + linux"
+  - "joe zollo :: principal security engineer @ first advantage"
+  - "20 years: network tech -> sysadmin -> SRE -> staff -> principal"
+  - "cloud security | policy-as-code | devsecops | infra-as-code"
 
 about:
   - >-
-    I'm a Staff Engineer on the UEM Cloud Services / SaaS team at Omnissa, the
-    company spun out of VMware's end-user computing division. I lead the
-    infrastructure and automation projects behind Workspace ONE UEM SaaS: moving
-    the platform from VMware Cloud on AWS to AWS native services, and moving our
-    source control and CI from Bitbucket and Bamboo to GitHub Actions.
+    I'm a Principal Security Engineer on the Product Architecture & Security
+    Engineering team at First Advantage. I set the direction for cloud security
+    across AWS, Azure and on-prem: I wrote the company's 2026 Cloud Security
+    Strategy, led a unified multi-cloud WAF program built as policy-as-code, rolled
+    out CIS-aligned posture management and preventative guardrails, and build the
+    platforms and AI automation that turn security findings into fixed problems.
   - >-
     I got here the long way. I started out wiring office networks and building
-    Exchange servers, spent seven years running IT for over a hundred small and
-    mid-sized businesses, and then joined VMware, where I went from lab
-    infrastructure to SRE to Staff Engineer. Along the way I picked up a strong
-    bias for automation, testing, and code that other people can reuse.
+    Exchange servers, spent seven years running IT and security for over a hundred
+    small and mid-sized businesses, then spent seven years at VMware and Omnissa,
+    going from lab infrastructure to SRE to Staff Engineer on the Workspace ONE UEM
+    SaaS platform. That background is why I treat security as an engineering
+    problem: guardrails in code, pipelines with tests, and tools developers
+    actually want to use.
   - >-
     Outside of work I run a homelab rack that is closer to a small production
     environment than a hobby, and I write open-source, self-hostable apps that
@@ -43,10 +47,10 @@ about:
 stats:
   - value: "20+"
     label: years in IT and infrastructure
+  - value: "3"
+    label: platforms under one WAF program (AWS, Azure, F5)
   - value: "6,000"
     label: Windows and Linux VMs managed with Ansible
-  - value: "125 → 1"
-    label: repositories consolidated into one monorepo
   - value: "EPIC²"
     label: VMware's top award, 2021 (8 people a year)
 
