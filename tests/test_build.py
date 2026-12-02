@@ -99,3 +99,22 @@ def test_csp_allows_inline_scripts(dist):
     for page in ("index.html", "404.html"):
         for digest in build.inline_script_hashes((dist / page).read_text(encoding="utf-8")):
             assert digest in headers
+
+
+def test_gallery_photos_have_no_metadata(dist):
+    """Conference photos must not leak camera, time or GPS metadata, in the repo or on the site."""
+    from PIL import Image
+
+    files = sorted(build.GALLERY.glob("*.jpg")) + sorted((dist / "img").glob("gallery-*"))
+    assert files, "no gallery photos found"
+    for path in files:
+        with Image.open(path) as im:
+            assert not im.getexif(), f"EXIF metadata in {path.name}"
+
+
+def test_gallery_listed(dist):
+    html = (dist / "index.html").read_text(encoding="utf-8")
+    photos = build.load_content()["gallery"]["photos"]
+    assert html.count('class="polaroid snap"') == len(photos)
+    for p in photos:
+        assert p["alt"] in html

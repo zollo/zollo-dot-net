@@ -30,6 +30,8 @@ CONTENT = ROOT / "content"
 TEMPLATES = ROOT / "templates"
 STATIC = ROOT / "static"
 PHOTOS = ROOT / "assets" / "photos"
+GALLERY = PHOTOS / "gallery"
+GALLERY_WIDTHS = (400, 800)
 
 # name -> (source file, widths to generate, crop aspect (w/h) or None)
 IMAGES = {
@@ -55,12 +57,23 @@ def fingerprint(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()[:10]
 
 
-def build_images(out: Path) -> dict:
-    """Resize each photo to several widths, as WebP and JPEG. Returns template metadata."""
+def gallery_images(content: dict) -> dict:
+    """IMAGES-style entries for the photos listed in content/gallery.yaml."""
+    return {
+        "gallery-" + Path(p["file"]).stem: (Path("gallery") / p["file"], GALLERY_WIDTHS, None)
+        for p in content.get("gallery", {}).get("photos", [])
+    }
+
+
+def build_images(out: Path, extra: dict | None = None) -> dict:
+    """Resize each photo to several widths, as WebP and JPEG. Returns template metadata.
+
+    Pillow only writes EXIF when asked to, so the outputs carry no camera or GPS metadata.
+    """
     img_dir = out / "img"
     img_dir.mkdir(parents=True, exist_ok=True)
     meta = {}
-    for name, (src_name, widths, aspect) in IMAGES.items():
+    for name, (src_name, widths, aspect) in {**IMAGES, **(extra or {})}.items():
         src = Image.open(PHOTOS / src_name)
         src = ImageOps.exif_transpose(src).convert("RGB")
         if aspect:
@@ -123,7 +136,7 @@ def build(out: Path) -> None:
     out.mkdir(parents=True)
 
     content = load_content()
-    images = build_images(out)
+    images = build_images(out, gallery_images(content))
     assets = copy_static(out)
 
     env = Environment(

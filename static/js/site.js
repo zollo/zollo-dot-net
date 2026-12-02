@@ -120,7 +120,7 @@
       print("  homelab    what's in the rack");
       print("  contact    how to reach me");
       print("  github     open my GitHub");
-      print("  cd <name>  jump to a section (about, experience, projects, homelab, skills)");
+      print("  cd <name>  jump to a section (about, experience, photos, projects, homelab, skills)");
       print("  theme      switch light/dark");
       print("  clear      clear the screen");
     },
