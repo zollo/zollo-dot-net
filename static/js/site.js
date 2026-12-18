@@ -164,16 +164,16 @@
     },
     exit: function () { print("there is no escape. but there is a 'contact' command."); },
     rm: function () { print("rm: permission denied. backups are tested, too.", "err"); },
-    psc: function () {
-      var on = root.classList.toggle("psc");
-      print(on ? "purple comic sans: engaged. type 'psc' again to restore dignity."
+    pcs: function () {
+      var on = root.classList.toggle("pcs");
+      print(on ? "purple comic sans: engaged. type 'pcs' again to restore dignity."
                : "purple comic sans: disengaged. dignity restored.", "hi");
     },
     uptime: function () { print("up 20 years, load average: coffee, coffee, coffee"); }
   };
 
   /* easter eggs stay out of 'help' and tab completion */
-  var hidden = { psc: true };
+  var hidden = { pcs: true };
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
