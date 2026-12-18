@@ -410,6 +410,8 @@ h3 { margin: 0; font-size: 1.05rem; letter-spacing: -0.01em; }
 /* ── easter egg: `psc` in the contact terminal ───────── */
 :root.psc { --psc: #c084fc; }
 :root.psc[data-theme="light"] { --psc: #7e22ce; }
+/* the terminal and rack stay dark in light mode, so they keep the light purple */
+:root.psc .term, :root.psc .rack { --psc: #c084fc; }
 :root.psc body,
 :root.psc body *,
 :root.psc body *::before,
