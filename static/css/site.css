@@ -406,3 +406,21 @@ h3 { margin: 0; font-size: 1.05rem; letter-spacing: -0.01em; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .js .hero .term [data-line] { opacity: 1; }
 }
+
+/* ── easter egg: `psc` in the contact terminal ───────── */
+:root.psc { --psc: #c084fc; }
+:root.psc[data-theme="light"] { --psc: #7e22ce; }
+:root.psc body,
+:root.psc body *,
+:root.psc body *::before,
+:root.psc body *::after {
+  font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", "Comic Neue", cursive !important;
+  color: var(--psc) !important;
+}
+/* keep the filled button readable: purple fill, dark text */
+:root.psc .btn-primary,
+:root.psc .btn-primary * {
+  background-color: var(--psc) !important;
+  border-color: var(--psc) !important;
+  color: var(--bg) !important;
+}
